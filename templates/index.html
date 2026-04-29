@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Asistente Virtual de Soporte Técnico</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Asistente Virtual de Soporte Técnico</h1>
+        <p class="subtitle">
+            Sistema basado en Inteligencia Artificial y Procesamiento de Lenguaje Natural
+        </p>
+
+        <form method="post" action="/consultar">
+            <label for="pregunta">Describe tu problema técnico:</label>
+            <textarea 
+                id="pregunta" 
+                name="pregunta" 
+                rows="4" 
+                placeholder="Ejemplo: No puedo conectarme a la VPN"
+                required>{{ pregunta if pregunta else "" }}</textarea>
+
+            <button type="submit">Consultar asistente</button>
+        </form>
+
+        {% if resultado %}
+        <div class="respuesta">
+            <h2>{{ resultado.titulo }}</h2>
+            <p><strong>Categoría detectada:</strong> {{ resultado.categoria }}</p>
+            <p>{{ resultado.respuesta }}</p>
+        </div>
+        {% endif %}
+    </div>
+
+</body>
+</html>

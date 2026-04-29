@@ -1,0 +1,77 @@
+pregunta,categoria
+"No puedo conectarme a la VPN",vpn
+"La VPN no funciona",vpn
+"Me da error al abrir la VPN",vpn
+"No conecta la VPN de la empresa",vpn
+"El cliente VPN se queda cargando",vpn
+"La VPN pide usuario y contraseña todo el rato",vpn
+"No puedo acceder a la red desde casa",vpn
+"Error de autenticación en la VPN",vpn
+"La conexión VPN se corta continuamente",vpn
+"No tengo acceso remoto a la empresa",vpn
+
+"He olvidado mi contraseña",password
+"No recuerdo mi clave de acceso",password
+"Quiero cambiar mi contraseña",password
+"La contraseña no funciona",password
+"Mi usuario está bloqueado",password
+"No puedo iniciar sesión",password
+"Necesito recuperar la contraseña",password
+"Me dice contraseña incorrecta",password
+"Se ha bloqueado mi cuenta",password
+"No puedo entrar con mi usuario",password
+
+"No puedo acceder al correo",correo
+"El correo no funciona",correo
+"No recibo emails",correo
+"No puedo enviar correos",correo
+"Outlook no abre",correo
+"El buzón está lleno",correo
+"Me da error el correo electrónico",correo
+"No sincroniza el correo",correo
+"No llegan los mensajes",correo
+"El correo se queda cargando",correo
+
+"Internet va muy lento",internet
+"No tengo conexión a internet",internet
+"La red va lenta",internet
+"No cargan las páginas web",internet
+"Se cae la conexión continuamente",internet
+"No puedo navegar",internet
+"El wifi no funciona",internet
+"La conexión es inestable",internet
+"Internet se corta cada poco tiempo",internet
+"No tengo acceso a la red",internet
+
+"La impresora no imprime",impresora
+"No puedo imprimir documentos",impresora
+"La impresora aparece sin conexión",impresora
+"Los documentos se quedan en cola",impresora
+"La impresora da error",impresora
+"No detecta la impresora",impresora
+"Necesito imprimir y no funciona",impresora
+"La impresora no responde",impresora
+"No sale el papel impreso",impresora
+"Error al enviar documento a la impresora",impresora
+
+"El ordenador va muy lento",rendimiento
+"El equipo tarda mucho en arrancar",rendimiento
+"El sistema se queda bloqueado",rendimiento
+"El ordenador se congela",rendimiento
+"Las aplicaciones tardan en abrir",rendimiento
+"El portátil funciona muy lento",rendimiento
+"El equipo no responde",rendimiento
+"Todo va muy despacio",rendimiento
+"El sistema tiene mucho retraso",rendimiento
+"El ordenador se bloquea continuamente",rendimiento
+
+"No puedo instalar un programa",software
+"La aplicación no se abre",software
+"El programa da error al iniciar",software
+"Necesito instalar una aplicación",software
+"El software se cierra solo",software
+"La aplicación no responde",software
+"No funciona el programa de gestión",software
+"Me aparece un error en la aplicación",software
+"El programa se queda bloqueado",software
+"No puedo actualizar el software",software

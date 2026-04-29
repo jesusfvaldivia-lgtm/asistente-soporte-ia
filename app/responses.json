@@ -1,0 +1,34 @@
+{
+  "vpn": {
+    "titulo": "Problema de conexión VPN",
+    "respuesta": "Parece un problema relacionado con la VPN. Comprueba que tienes conexión a Internet, verifica tus credenciales, reinicia el cliente VPN y vuelve a intentarlo. Si el error continúa, contacta con soporte técnico para revisar permisos o configuración."
+  },
+  "password": {
+    "titulo": "Problema de contraseña o acceso",
+    "respuesta": "La consulta parece relacionada con contraseña o acceso de usuario. Se recomienda comprobar que el usuario es correcto, restablecer la contraseña desde el portal corporativo y verificar si la cuenta está bloqueada."
+  },
+  "correo": {
+    "titulo": "Problema con el correo electrónico",
+    "respuesta": "Parece un problema de correo electrónico. Comprueba la conexión, revisa si Outlook o el cliente de correo está actualizado, verifica el tamaño del buzón y prueba a iniciar sesión desde el correo web."
+  },
+  "internet": {
+    "titulo": "Problema de conexión a Internet",
+    "respuesta": "La incidencia parece relacionada con la conexión a Internet. Reinicia el router, comprueba la conexión WiFi o cableada, prueba a acceder a varias páginas y verifica si otros dispositivos tienen el mismo problema."
+  },
+  "impresora": {
+    "titulo": "Problema con la impresora",
+    "respuesta": "La consulta parece relacionada con impresión. Comprueba que la impresora está encendida, conectada a la red, con papel y tinta, y revisa si existen documentos bloqueados en la cola de impresión."
+  },
+  "rendimiento": {
+    "titulo": "Problema de rendimiento del equipo",
+    "respuesta": "El problema parece relacionado con el rendimiento del equipo. Se recomienda cerrar aplicaciones innecesarias, reiniciar el ordenador, revisar el uso de CPU y memoria, y comprobar si existen actualizaciones pendientes."
+  },
+  "software": {
+    "titulo": "Problema con una aplicación o software",
+    "respuesta": "La consulta parece relacionada con una aplicación. Comprueba si el programa está correctamente instalado, reinicia la aplicación, verifica actualizaciones disponibles y revisa si el error aparece con otros usuarios."
+  },
+  "desconocido": {
+    "titulo": "Consulta no identificada",
+    "respuesta": "No se ha podido identificar claramente el tipo de incidencia. Se recomienda ampliar la información del problema o contactar con soporte técnico para una revisión personalizada."
+  }
+}
